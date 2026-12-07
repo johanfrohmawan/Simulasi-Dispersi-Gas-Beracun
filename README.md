@@ -48,4 +48,4 @@ Verifikasi ambang dengan SDS/regulasi setempat.
 - Inspirasi: github.com/riezqa/3DGasDispersionModel
 
 ## Penulis
-Nama / NIM / Kelompok – Mata kuliah – Dosen
+Johan F. Rohmawan / 2506564172 / Analisa Data Dalam Keselamatan Proses – Ir. Riezqa Andika, S.T., Ph.D.
