@@ -13,15 +13,13 @@ dengan model fisika, lalu melatih surrogate ML agar ribuan skenario cuaca dapat 
 
 ## Struktur repositori
 ```
-├── Simulasi_Dispersi_Gas_PSM.ipynb   # notebook utama (Run All)
-├── data/dataset_sintetis_contoh.csv  # contoh data hasil model fisika
-├── requirements.txt
+├── Simulasi_Dispersi_Gas_H2S.ipynb   # notebook utama (Run All)
 └── README.md
 ```
 
 ## Cara menjalankan (reproducible)
-1. Klik badge **Open in Colab** (ganti `USERNAME/NAMA-REPO`)
-2. `Runtime > Run all` – tidak ada path lokal; seluruh output dibuat di sesi Colab
+1. Klik badge **Open in Colab** (ganti `johanfrohmawan/Simulasi Dispersi Gas Beracun + Surrogate Machine Learning (Manajemen Keselamatan Proses`)
+2. `Runtime > Run all`
 3. Ubah `CONFIG` untuk skenario lain (bahan, laju emisi, angin, stabilitas atmosfer)
 
 ## Metode
@@ -33,7 +31,7 @@ dengan model fisika, lalu melatih surrogate ML agar ribuan skenario cuaca dapat 
 | Aplikasi PSM | Jarak bahaya vs REL/OSHA/IDLH, peta plume, peluang melampaui ambang |
 
 ## Hasil
-Tambahkan di sini gambar `plume_map.png` dan `parity_plot.png` serta tabel jarak bahaya dari notebook.
+Menambahkan gambar `Surrogate vs model fisika.png` dan `H2S, kelas D.png` serta tabel jarak bahaya dari notebook.
 
 ## Batasan
 Untuk edukasi/penapisan awal. Tidak memodelkan plume rise, gas berat, topografi, bangunan, atau arah angin.
