@@ -1,10 +1,9 @@
-# Simulasi Dispersi Gas Beracun + Surrogate Machine Learning (Manajemen Keselamatan Proses)
+# Simulasi Dispersi Gas Beracun (Manajemen Keselamatan Proses)
 
 Tugas Pengganti UAS – Pemodelan Berbasis Python di Google Colab.
 Pendekatan: **First Principle Model** (gas ideal, kekekalan massa, Gaussian plume) + **Machine Learning** (neural network surrogate).
 
-[![Open In Colab](https://colab.research.google.com/drive/1eV9eQDDscZ3QbJSBkEU_LaHID1wrAbS_#scrollTo=K-mlDRpYOXqP](https://github.com/johanfrohmawan/Simulasi-Dispersi-Gas-Beracun-Surrogate-Machine-Learning/blob/main/Simulasi_Dispersi_Gas_H2S.ipynb)
-
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/johanfrohmawan/Simulasi-Dispersi-Gas-Beracun/blob/main/Simulasi_Dispersi_Gas_H2S.ipynb)
 
 
 ## Latar belakang & tujuan
