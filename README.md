@@ -30,7 +30,7 @@ dengan model fisika, lalu melatih surrogate ML agar ribuan skenario cuaca dapat 
 | Aplikasi PSM | Jarak bahaya vs REL/OSHA/IDLH, peta plume, peluang melampaui ambang |
 
 ## Hasil
-Menambahkan gambar `Surrogate vs model fisika.png` dan `H2S, kelas D.png` serta tabel jarak bahaya dari notebook.
+Menambahkan gambar `surrogate_vs_fisika.png` dan `h2s_kelas_d.png` serta tabel jarak bahaya dari notebook.
 
 ## Batasan
 Untuk edukasi/penapisan awal. Tidak memodelkan plume rise, gas berat, topografi, bangunan, atau arah angin.
